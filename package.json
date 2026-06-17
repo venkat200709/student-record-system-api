@@ -1,0 +1,19 @@
+{
+  "name": "vs-codes",
+  "version": "1.0.0",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "student-record-system-api"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "\"C:\\Users\\venka\\Documents\\Venkat\\VS codes\\src\\projectnode.mjs\"",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
